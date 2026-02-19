@@ -27,7 +27,7 @@ A modern RESTful API built with FastAPI for managing tasks with JWT-based authen
 ### Installation
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/task-manager-api.git
+git clone https://github.com/LashaKhutsishvili/task-manager-api.git
 cd task-manager-api
 
 # Create virtual environment
@@ -45,6 +45,10 @@ uvicorn main:app --reload
 ### Access API
 - Documentation: http://127.0.0.1:8000/docs
 - Health Check: http://127.0.0.1:8000/health
+
+## 🌐 Live Demo
+
+👉 **[View Live API Documentation](https://your-app-name.up.railway.app/docs)** _(Coming soon after Railway deployment)_
 
 ## 📡 API Endpoints
 
@@ -115,15 +119,21 @@ task-manager-api/
 ## 🚢 Deployment
 
 Deploy to Railway:
-```bash
+```bash 
 railway up
 ```
 
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+**Lasha Khutsishvili**
+- GitHub: [@LashaKhutsishvili](https://github.com/LashaKhutsishvili)
+- Email: lashak84@gmail.com
+
+## 🙏 Acknowledgments
+
+- [FastAPI Documentation](https://fastapi.tiangolo.com/)
+- [SQLAlchemy Documentation](https://docs.sqlalchemy.org/)
+- [JWT.io](https://jwt.io/)
 
 ---
 
